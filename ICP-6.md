@@ -18,6 +18,7 @@ The other task was to develop a traffic signal using node red flows. This task w
 
 
 
-Finally, this traffic signal flow was modified to control it with dashboard switch. The video of this can be found below:
+Finally, this traffic signal flow was modified to control it with dashboard switch. The image of this can be found below:
 
+![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/ICP6/Documentation/Images/1.JPG)
 
