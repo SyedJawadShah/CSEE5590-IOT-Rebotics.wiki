@@ -7,7 +7,7 @@ Lesson Description: Adafruit Visualization of the IOT sensors for professional L
 
 Team 1: Ahmed, Cameron, Marajan, Syed Jawad
 
-Contributions: 
+**Contributions:** 
 
 Ahmed: Coding and Visualization.
 
