@@ -32,7 +32,7 @@ Task 1:
 
 Task 2:
 
-In this task the DHTT sensor was connected on the board along with led lights. This integrated system of DHTT and LED lights was used to read different temperature and display different colors. This task was accomplished in the class and screen shots of this are below: 
+In this task the DHTT sensor was connected on the board along with led lights. This integrated system of DHTT and LED lights was used to read different readings from DHTT sensor and display different colors. This task was accomplished in the class and screen shots of this are below: 
 
 ![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/ICP7/Documentation/Images/7.jpg)
 ![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/ICP7/Documentation/Images/8.gif)
