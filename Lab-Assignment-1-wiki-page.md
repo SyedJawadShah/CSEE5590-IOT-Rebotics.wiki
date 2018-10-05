@@ -63,6 +63,7 @@ Humidity and Temp:
 
 
 Code Snippet:
+
 Libraries:
 
 ![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/Assignment1/Images/5.png) 
