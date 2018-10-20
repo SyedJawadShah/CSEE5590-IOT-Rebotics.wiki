@@ -15,4 +15,5 @@ The students started to connect finger print sensor to the Arduino and started w
 Task 2:
 
 In this task the Arduino was connected to the Raspberry PI 3 system. In this integration of two devices task, the goal was to have these two system talk to each other. As result a Hello message was sent by Arduino and flash light turned on and message was received at Raspberry PI 3 system. The youtube link of this task is provided below:
+
 [Youtube Video of the task2](https://youtu.be/I5G24fnW4Ag)
