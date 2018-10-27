@@ -31,4 +31,5 @@ Once this task was accomplished the next phase was to generate the QR code that 
 ![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/Module%202%20ICP%202/images/app%20installation%20on%20the%20phone.jpg)
 
 
-Finally, the last part of the task was to connect a humidity sensor and led lights on the board and connect this Arduino system to the app on the android device. Then communicate with the Arduino system through the app. This task was accomplished and Led lights of green and red were controlled by the app on the Arduino and the Arduino was also sending information to the app in terms of humidity data and temperature. So this bi-communicating system was established in the class and the video of this system is below.
+Finally, the last part of the task was to connect a humidity sensor and led lights on the board and connect this Arduino system to the app on the android device. Then communicate with the Arduino system through the app. This task was accomplished and Led lights of green and red were controlled by the app on the Arduino and the Arduino was also sending information to the app in terms of humidity data and temperature. So this bi-communicating system was established in the class and the youtube link of the video of this system is below.
+
