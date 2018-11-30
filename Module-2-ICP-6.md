@@ -6,4 +6,4 @@ Members: Ahmad, Cameron, Marajan, Syed Jawad
 
 Objective:
 
-The objective of this lab is to connect Arduino to Raspberry PI and also build a firefighting robot and control its movement with app. Initially, the class started with short lecture and students were asked to complete their ICP.
+The objective of this lab is to connect Nao Robot with computer interface and perform some voice command. So in
