@@ -31,6 +31,18 @@ The goal of this project was to create visualization system based on Arduino and
 The data from weather sensor was dynamically displayed on the app in the form of charts and the data was displayed in the intervals of hours. Below are the screen shots of this project along with a youtube link that shows the video of this project. 		
 
 Screen Shots:
+
+https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p1.jpg
+
+https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p2.jpg
+
+https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p3.jpg
+
+https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p4.jpg
+
+https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p5.jpg
+
+https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p6.jpg
  
  
 
