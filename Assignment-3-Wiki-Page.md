@@ -53,8 +53,6 @@ Screen Shots:
  
  
 
-
-
 Youtube Video Link:
-click here for the video
+[CLick here for video](https://youtu.be/KdpFG_67q9c)
 
