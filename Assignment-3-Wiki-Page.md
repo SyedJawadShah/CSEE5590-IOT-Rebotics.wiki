@@ -32,17 +32,17 @@ The data from weather sensor was dynamically displayed on the app in the form of
 
 Screen Shots:
 
-https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p1.jpg
+![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p1.jpg)
 
-https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p2.jpg
+![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p2.jpg)
 
-https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p3.jpg
+![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p3.jpg)
 
-https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p4.jpg
+![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p4.jpg)
 
-https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p5.jpg
+![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p5.jpg)
 
-https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p6.jpg
+![](https://github.com/SyedJawadShah/CSEE5590-IOT-Rebotics/blob/master/IOT%20Assignment%203/Documentation/images/a3p6.jpg)
  
  
 
